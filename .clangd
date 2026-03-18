@@ -1,0 +1,12 @@
+CompileFlags:
+  Add:
+    - -isystem/Users/juulchristiaens/zephyr-sdk-0.17.4/xtensa-espressif_esp32_zephyr-elf/picolibc/include
+    - -isystem/Users/juulchristiaens/zephyr-sdk-0.17.4/xtensa-espressif_esp32_zephyr-elf/xtensa-espressif_esp32_zephyr-elf/include
+  Remove:
+    - -mfpu*
+    - -mfloat-abi*
+    - -mthumb
+    - -fstrict-volatile-bitfields
+    - -mlongcalls
+    - -fno-reorder-functions
+    - -fno-printf-return-value
