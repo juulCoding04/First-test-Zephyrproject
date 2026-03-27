@@ -28,6 +28,6 @@ static const struct bt_data sd[] = {
     BT_DATA(BT_DATA_NAME_COMPLETE, DEVICE_NAME, DEVICE_NAME_LEN),
 };
 
-static void bt_ready(int err);
+void bt_ready(int err);
 
 void bt_main();

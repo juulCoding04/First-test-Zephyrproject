@@ -5,7 +5,7 @@
 #include "zephyr/sys/util.h"
 #include <stddef.h>
 
-static void bt_ready(int err) {
+void bt_ready(int err) {
     char addr_s[BT_ADDR_LE_STR_LEN];
     bt_addr_le_t addr = {0};
     size_t count = 1;
